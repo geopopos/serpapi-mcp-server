@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "serpapi-trends": {
+      "command": "python",
+      "args": [
+        "-m",
+        "serpapi_trends_mcp.server"
+      ],
+      "cwd": "/absolute/path/to/serpapi-trends-mcp",
+      "env": {
+        "SERPAPI_KEY": "your-serpapi-key-here"
+      }
+    }
+  }
+}
